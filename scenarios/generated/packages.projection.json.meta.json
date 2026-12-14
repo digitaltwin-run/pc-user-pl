@@ -1,0 +1,16 @@
+{
+  "artifactSha256": "sha256:4add4bf9ada586011c67762a8dcb94f1aa7f334db0dd2db65cf1a9286a083abb",
+  "entryCount": 3,
+  "generator": {
+    "name": "wellmanifest-registry",
+    "version": "0.1.0"
+  },
+  "projectionId": "CYBERMYSZ_PACKAGES_V1",
+  "schema": "wellmanifest.registry/sidecar/v1",
+  "semanticSha256": "sha256:a0b83beb15a8c281219edeb77240c98441a3b0d60d691ba8f979c63b81183f46",
+  "source": "scenarios/catalog.registry.policy",
+  "specSha256": "sha256:6e53cf3bfe4b0b7ea7c238d00014cccac999a720722961d08062818165ca50c4",
+  "target": "scenarios/generated/packages.projection.json",
+  "targetFormat": "repo-json@1",
+  "targetSchema": "digitaltwin.pc-user-pl/packages/v1"
+}

@@ -1,0 +1,15 @@
+# wellmanifest.registry/toon@1 projection=CYBERMYSZ_SOLUTIONS_V1 schema=wellmanifest.poa/registry/v1
+entries[13]{id,uri,source_kind,effects}:
+  ceny-dostawcow,poa-process://ceny-dostawcow,poa-process,read
+  dodaj-produkt,poa-process://dodaj-produkt,poa-process,read
+  faktura-pdf-do-erp,poa-process://faktura-pdf-do-erp,poa-process,read
+  follow-up,poa-process://follow-up,poa-process,read
+  hr-kandydaci,poa-process://hr-kandydaci,poa-process,read
+  mail-do-crm,poa-process://mail-do-crm,poa-process,read
+  raport-dzienny,poa-process://raport-dzienny,poa-process,read
+  raport-naleznosci,poa-process://raport-naleznosci,poa-process,read
+  reklamacje,poa-process://reklamacje,poa-process,read
+  status-platnosci,poa-process://status-platnosci,poa-process,read
+  status-zamowien,poa-process://status-zamowien,poa-process,read
+  test-formularza,poa-process://test-formularza,poa-process,read
+  zlecenie-tms,poa-process://zlecenie-tms,poa-process,read
