@@ -1,0 +1,196 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "ceny-dostawcow",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://ceny-dostawcow"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "dodaj-produkt",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://dodaj-produkt"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "faktura-pdf-do-erp",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://faktura-pdf-do-erp"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "follow-up",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://follow-up"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "hr-kandydaci",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://hr-kandydaci"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "mail-do-crm",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://mail-do-crm"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "raport-dzienny",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://raport-dzienny"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "raport-naleznosci",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://raport-naleznosci"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "reklamacje",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://reklamacje"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "status-platnosci",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://status-platnosci"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "status-zamowien",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://status-zamowien"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "test-formularza",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://test-formularza"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "zlecenie-tms",
+      "source_id": "CYBERMYSZ_SOLUTIONS",
+      "source_kind": "poa-process",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:solution"
+      ],
+      "uri": "poa-process://zlecenie-tms"
+    }
+  ],
+  "entry_count": 13,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CYBERMYSZ_SOLUTIONS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "scenarios/catalog.registry.policy",
+  "spec_sha256": "sha256:6e53cf3bfe4b0b7ea7c238d00014cccac999a720722961d08062818165ca50c4",
+  "target_schema": "wellmanifest.poa/registry/v1",
+  "ttl": null
+}

@@ -1,0 +1,56 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "biuro-start",
+      "source_id": "CYBERMYSZ_PACKAGES",
+      "source_kind": "artifact",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:package"
+      ],
+      "uri": "artifact://biuro-start"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "ecommerce-start",
+      "source_id": "CYBERMYSZ_PACKAGES",
+      "source_kind": "artifact",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:package"
+      ],
+      "uri": "artifact://ecommerce-start"
+    },
+    {
+      "content_sha256": "sha256:9ad77473f83fffd173b70f267b24c1bee31a524292bede001cfc539f4aba848f",
+      "effects": [
+        "read"
+      ],
+      "id": "ksiegowosc-start",
+      "source_id": "CYBERMYSZ_PACKAGES",
+      "source_kind": "artifact",
+      "source_path": "scenarios/catalog.json",
+      "tags": [
+        "catalog:package"
+      ],
+      "uri": "artifact://ksiegowosc-start"
+    }
+  ],
+  "entry_count": 3,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CYBERMYSZ_PACKAGES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "scenarios/catalog.registry.policy",
+  "spec_sha256": "sha256:6e53cf3bfe4b0b7ea7c238d00014cccac999a720722961d08062818165ca50c4",
+  "target_schema": "digitaltwin.pc-user-pl/packages/v1",
+  "ttl": null
+}

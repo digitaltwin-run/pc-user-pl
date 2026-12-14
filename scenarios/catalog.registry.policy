@@ -1,0 +1,59 @@
+DOCUMENT PC_USER_PL_SCENARIOS_REGISTRY
+VERSION 1
+LANGUAGE EN
+MODE STRICT
+PURPOSE "Declarative Policy DSL v1.1 compilation for digitaltwin-run/pc-user-pl packages and solutions"
+POLICY "wellmanifest.registry/policy/v1"
+
+SOURCE CYBERMYSZ_PACKAGES
+  KIND = "artifact"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "packages"
+  ROOTS = ["scenarios/catalog.json"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+SOURCE CYBERMYSZ_SOLUTIONS
+  KIND = "poa-process"
+  ADAPTER = "json-entries@v1"
+  COLLECTION_KEY = "solutions"
+  ROOTS = ["scenarios/catalog.json"]
+  SYMLINKS = "forbid"
+  PIN_MODE = "content-sha256"
+END
+
+PROJECTION CYBERMYSZ_PACKAGES_V1
+  SCHEMA = "digitaltwin.pc-user-pl/packages/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "scenarios/generated/packages.projection.json"
+  HASHES = ["artifactSha256", "semanticSha256"]
+  SORT_BY = ["id"]
+END
+
+PROJECTION CYBERMYSZ_SOLUTIONS_V1
+  SCHEMA = "wellmanifest.poa/registry/v1"
+  FORMAT = "repo-json@1"
+  OUTPUT = "scenarios/generated/solutions.projection.json"
+  ALSO_EMIT = ["toon@1"]
+  HASHES = ["artifactSha256", "semanticSha256"]
+  SORT_BY = ["id"]
+END
+
+RULE PC-SEC-001 TYPE FORBIDDEN
+WHEN ENTRY.HAS_SECRET_LITERAL = TRUE OR ENTRY.IS_SYMLINK = TRUE
+FORBID INCLUDE
+DO RECORD REASON = "SECRET_OR_SYMLINK_FORBIDDEN"
+
+RULE PC-PKG-001 TYPE REQUIRED
+WHEN ENTRY.HAS_SECRET_LITERAL = FALSE AND ENTRY.IS_SYMLINK = FALSE AND SOURCE.ID = "CYBERMYSZ_PACKAGES"
+DO INCLUDE TARGET = CYBERMYSZ_PACKAGES_V1 TAG = "catalog:package"
+
+RULE PC-SOL-001 TYPE REQUIRED
+WHEN ENTRY.HAS_SECRET_LITERAL = FALSE AND ENTRY.IS_SYMLINK = FALSE AND SOURCE.ID = "CYBERMYSZ_SOLUTIONS"
+DO INCLUDE TARGET = CYBERMYSZ_SOLUTIONS_V1 TAG = "catalog:solution"
+
+ASSERT UNIQUE(CYBERMYSZ_PACKAGES_V1, "id")
+ASSERT UNIQUE(CYBERMYSZ_SOLUTIONS_V1, "id")
+ASSERT COUNT(CYBERMYSZ_PACKAGES_V1) >= 1
+ASSERT COUNT(CYBERMYSZ_SOLUTIONS_V1) >= 1
